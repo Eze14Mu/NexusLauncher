@@ -18,6 +18,10 @@ For more details, check out our [wiki](https://pojavlauncher.app/)!
 
 **PojavLauncher has been discontinued** and is no longer supported. Its successor is available [here](https://github.com/AngelAuraMC/Amethyst-Android).
 
+## News
+
+I'll revive pojav launcher into NexusLauncher I'll need a lot of people and contributors
+
 ## Table of Contents
 
 * [Introduction](#introduction)
